@@ -1,6 +1,19 @@
-# Portfolio Website 🤩
+# 🚀 Abhishek Patidar - Portfolio Website
 
-![Capture d'écran 2024-12-07 115047](https://github.com/user-attachments/assets/60ff2355-555c-411f-b5df-5d5590b66f9c)
-![Capture d'écran 2024-12-07 115110](https://github.com/user-attachments/assets/ff09962f-a743-4056-abb0-295cdd1ec862)
+Welcome to my **personal portfolio website**.  
+This project showcases my skills, projects, and experience as a Full Stack Developer (Java + Python + MERN).  
 
+---
 
+## 🌐 Live Demo
+🔗 [View Portfolio](https://abhipatidar997.github.io/MyPortfolioWeb/)  
+
+---
+
+## 📸 Screenshots
+
+### 🏠 Homepage
+![Homepage Screenshot](assets/img/Screenshot%202025-08-23%20023048.png)
+
+### 📱 Responsive View
+![Responsive Screenshot](assets/img/Screenshot%202025-08-23%20024646.pngresponsive.png)
